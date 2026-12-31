@@ -1,3 +1,5 @@
+[![russia must lose. Ukraine must win. Donate.](https://vitaliiyehorov.dev/ukraine/banner.svg)](https://savelife.in.ua/en/donate-en/)
+
 # SPOJ classical problems solved with PHP
 SPOJ PHP [classical problem solving](http://www.spoj.com/problems/classical). 
 This repository contains solutions in a separate numbered folder.
